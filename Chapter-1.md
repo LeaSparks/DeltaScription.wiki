@@ -33,7 +33,7 @@
 | ![alt](https://i.ibb.co/0yh2kX5g/Lancer.png) | Lancer | Rare | 1🩸 2🦴 |   2   |   5    | Card Kingdom | Bone Digger, (NS)Twister | Lancer(Bike) | Yes |
 | ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | N/A | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
 | ![alt](https://i.ibb.co/S7R0zp8x/Rouxls-Kaard.png) | Rouxls Kaard | Rare | 3🩸 |   2   |   6    | Card Kingdom | (NS)Immaculate Form, Annoying, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems |  | Yes |
-| ![alt](https://i.ibb.co/Df8xD8Zg/King.png) | King | Rare | 4🩸 2🦴 |   3   |   8    | Card Kingdom | Bone Digger, (NS)Eternal, (NS)Armortify, (NS)Coward |  | Yes |
+| ![alt](https://i.ibb.co/Df8xD8Zg/King.png) | King | Rare | 4🩸 2🦴 |   (NS)🎲   |   8    | Card Kingdom | Bone Digger, (NS)Eternal, (NS)Armortify, (NS)Coward |  | Yes |
 | ![alt](https://i.ibb.co/6c2ZqkNd/Jevil.png) | Jevil | Rare | 3🩸 5🦴 |   1   |   9    | Card Kingdom, Shadow Crystal | (NS)Marcescent, (NS)Revolve, (NS)Sharp Shot |  | Yes |
 
 ### Shop Cards
