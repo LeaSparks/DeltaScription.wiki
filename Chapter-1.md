@@ -7,14 +7,14 @@
 | ![alt](https://i.ibb.co/hxtD1bqY/Rudinn-Ranger.png) | Rudinn Ranger | Basic | 1 |   1   |   3    | Card Kingdom | (ATS)Bond | | No |
 | ![alt](https://i.ibb.co/xSMhn6Pt/Ball.png) | Ball | Basic  | 1🩸 |   1   |   2    | Card Kingdom | (NS)Valuable |    | No |
 | ![alt](https://i.ibb.co/yF4BQwn0/Blockler-A.png) | BlocklerA | Basic  | 1🩸 1🦴 |   2   |   2    | Card Kingdom | Mighty Leap |    | No |
-| ![alt](https://ibb.co/S7xSr8FM) | BlocklerB | Basic  | 1🩸 |   0   |   4    | Card Kingdom | Mighty Leap |    | No |
+| ![alt](https://i.ibb.co/qFn65fTc/Blockler-B.png) | BlocklerB | Basic  | 1🩸 |   0   |   4    | Card Kingdom | Mighty Leap |    | No |
 | ![alt](https://i.ibb.co/NdzXgDXY/Block-Tree.png) | Block Tree| Basic  | 1🩸 2🦴 |   0   |   6    | Card Kingdom, Terrain | (NS)Abstain, (NS)Blood From Stone, Mighty Leap |    | No |
 | ![alt](https://i.ibb.co/fVSBzYnV/Bloxer.png) | Bloxer | Basic  | 2🩸 |   2   |   3    | Card Kingdom | (NS)Landscaper, (NS)Bejeweled |    | No |
 | ![alt](https://i.ibb.co/1t8LZ6mG/Clover.png) | Clover | Basic  | 1🩸 3🦴 |   1   |   6    | Card Kingdom | Trifurcated Strike |    | No |
 | ![alt](https://i.ibb.co/mFDSfFNp/CRound.png) | C. Round | Basic  | 1🩸 |   1   |   3    | Card Kingdom, Canine | (NS)Wavering Strike, (NS)Globetrotter, Evolve4| K. Round | No |
 | ![alt](https://i.ibb.co/1Jpwsj2V/KRound.png) | K. Round | Rare | 1🩸 |   3   |   9    | Card Kingdom, Canine | (NS)Diagonal Strike, (NS)Morph Mover, (NS)Bone Dependent, (ATS)Draw Card | C. Round | No |
 | ![alt](https://i.ibb.co/mF55XHQY/Ponman.png) | Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | Strafe |    | No |
-| ![alt](https://ibb.co/RGtWzpzq) | Dark Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | (NS)Trophy Hunter |    | No |
+| ![alt](https://i.ibb.co/dsXyG0GR/Dark-Ponman.png) | Dark Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | (NS)Trophy Hunter |    | No |
 | ![alt](https://i.ibb.co/5xFLt4Y9/Sheary.png) | Sheary | Basic  | 2🩸 |   🪞   |   2    | Card Kingdom, Flower Kingdom | (NS)Snip |    | No |
 | ![alt](https://i.ibb.co/LdRbgc65/Hathy.png) | Hathy | Basic  | 1🩸 |   0   |   3    | Card Kingdom | (NS)Bandage Weaver, Evolve2 | Head Hathy | No |
 | ![alt](https://i.ibb.co/wFB93mhk/Head-Hathy.png) | Head Hathy | Basic  | 2🩸 2🦴 |   0   |   5    | Card Kingdom | (NS)Glitterheart, (NS)Healer |    | No |
@@ -30,14 +30,16 @@
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/0yh2kX5g/Lancer.png) | Lancer | Rare | 1🩸 2🦴 |   2   |   5    | Card Kingdom | Bone Digger, (NS)Twister | Lancer(Bike) | Yes |
 | ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | N/A | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
-| ![alt](url) | Rouxls Kaard | Rare | 3🩸 |   2   |   6    | Card Kingdom | (NS)Immaculate Form, Annoying, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems |  | Yes |
+| ![alt](https://i.ibb.co/S7R0zp8x/Rouxls-Kaard.png) | Rouxls Kaard | Rare | 3🩸 |   2   |   6    | Card Kingdom | (NS)Immaculate Form, Annoying, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems |  | Yes |
 | ![alt](https://i.ibb.co/Df8xD8Zg/King.png) | King | Rare | 4🩸 2🦴 |   3   |   8    | Card Kingdom | Bone Digger, (NS)Eternal, (NS)Armortify, (NS)Coward |  | Yes |
 | ![alt](https://i.ibb.co/6c2ZqkNd/Jevil.png) | Jevil | Rare | 3🩸 5🦴 |   1   |   9    | Card Kingdom, Shadow Crystal | (NS)Marcescent, (NS)Revolve, (NS)Sharp Shot |  | Yes |
 
 ### Shop Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/yBWL7MMv/Seam.png) | Seam | Rare | 4🩸 |   1   |   6    | Equipment | (NS)Kin Bearer x6 |  | Yes |
 | ![alt](https://i.ibb.co/zWky5TKw/Rules-Shop.png) | Rouxls Kaard's Shoppe | Rare | 4🩸 |   0   |   8    | Equipment | (NS)Immaculate Form, Annoying, (NS)Kin Bearer x2 |  | Yes |
 
 ### Equipment
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
