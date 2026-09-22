@@ -43,5 +43,5 @@
 | ![alt](https://i.ibb.co/zWky5TKw/Rules-Shop.png) | Rouxls Kaard's Shoppe | Rare | 4🩸 |   0   |   8    | Equipment | (NS)Immaculate Form, Annoying, (NS)Kin Bearer x2 |  | Yes |
 
 ### Equipment
-|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
