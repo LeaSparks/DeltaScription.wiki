@@ -24,10 +24,12 @@
 | ![alt](https://i.ibb.co/RG8NrcSK/Mr-Society.png) | Mr. Society | Basic  | 5🦴 |   1   |   4    | Card Kingdom | (NS)Home Run |    | No |
 | ![alt](https://i.ibb.co/J0M7Wdk/Royal-Coat-Rack.png) | Royal Coat Rack | Basic  | 2🦴 |   0   |   3    | Card Kingdom, Terrain | (NS)Crusher |    | No |
 | ![alt](https://i.ibb.co/N2CNbZ4x/Goulden-Sam.png) | Goulden Sam | Basic  | 2🩸 |   0   |   6    | Card Kingdom | (NS)Snare |    | No |
+| ![alt](https://i.ibb.co/8gJ6cN8x/Starbird.png) | Starbird | Basic  | 2🩸 |   1   |   4    | Card Kingdom, Bird | Airborne, (NS)Retreat |    | No |
 
 ### Main Characters
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/ynw2J1Nj/Starwalker.png) | Starwalker | Basic  | 2🩸 1🦴 |   2   |   3    | Card Kingdom | (NS)Fowl Play, Evolve4 | Final Starwalker | Yes |
 | ![alt](https://i.ibb.co/0yh2kX5g/Lancer.png) | Lancer | Rare | 1🩸 2🦴 |   2   |   5    | Card Kingdom | Bone Digger, (NS)Twister | Lancer(Bike) | Yes |
 | ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | N/A | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
 | ![alt](https://i.ibb.co/S7R0zp8x/Rouxls-Kaard.png) | Rouxls Kaard | Rare | 3🩸 |   2   |   6    | Card Kingdom | (NS)Immaculate Form, Annoying, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems |  | Yes |
