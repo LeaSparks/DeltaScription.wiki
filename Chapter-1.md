@@ -3,41 +3,41 @@
 ### Standard Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| Blank    | Rudinn | Deck | 0 |   1   |   1    | Card Kingdom | (ATS)Cowardly, Evolve2 | Rudinn Ranger | No |
-| Blank    | Rudinn Ranger | Basic | 1 |   1   |   3    | Card Kingdom | (ATS)Bond | | No |
-| Blank    | Ball | Basic  | 1🩸 |   1   |   2    | Card Kingdom | (NS)Valuable |    | No |
-| Blank    | BlocklerA | Basic  | 1🩸 1🦴 |   2   |   2    | Card Kingdom | Mighty Leap |    | No |
-| Blank    | BlocklerB | Basic  | 1🩸 |   0   |   4    | Card Kingdom | Mighty Leap |    | No |
-| Blank    | Block Tree| Basic  | 1🩸 2🦴 |   0   |   6    | Card Kingdom, Terrain | (NS)Abstain, (NS)Blood From Stone, Mighty Leap |    | No |
-| Blank    | Bloxer | Basic  | 2🩸 |   2   |   3    | Card Kingdom | (NS)Landscaper, (NS)Bejeweled |    | No |
-| Blank    | Clover | Basic  | 1🩸 3🦴 |   1   |   6    | Card Kingdom | Trifurcated Strike |    | No |
-| Blank    | C. Round | Basic  | 1🩸 |   1   |   3    | Card Kingdom, Canine | (NS)Wavering Strike, (NS)Globetrotter, Evolve4| K. Round | No |
-| Blank    | K. Round | Rare | 1🩸 |   3   |   9    | Card Kingdom, Canine | (NS)Diagonal Strike, (NS)Morph Mover, (NS)Bone Dependent, (ATS)Draw Card | C. Round | No |
-| Blank    | Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | Strafe |    | No |
-| Blank    | Dark Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | (NS)Trophy Hunter |    | No |
-| Blank    | Sheary | Basic  | 2🩸 |   🪞   |   2    | Card Kingdom, Flower Kingdom | (NS)Snip |    | No |
-| Blank    | Hathy | Basic  | 1🩸 |   0   |   3    | Card Kingdom | (NS)Bandage Weaver, Evolve2 | Head Hathy | No |
-| Blank    | Head Hathy | Basic  | 2🩸 2🦴 |   0   |   5    | Card Kingdom | (NS)Glitterheart, (NS)Healer |    | No |
-| Blank    | Jigsawry | Basic  | 2🦴 |   1   |   1    | Card Kingdom | (NS)Coward |    | No |
-| Blank    | Rabbick | Basic  | 1🩸 |   1   |   3    | Card Kingdom | (NS)Downdraft |    | No |
-| Blank    | Mr. Elegance | Basic  | 4🦴 |   1   |   3    | Card Kingdom | (NS)Diagonal Strike |    | No |
-| Blank    | Mr. Society | Basic  | 5🦴 |   1   |   4    | Card Kingdom | (NS)Home Run |    | No |
-| Blank    | Royal Coat Rack | Basic  | 2🦴 |   0   |   3    | Card Kingdom, Terrain | (NS)Crusher |    | No |
-| Blank    | Goulden Sam | Basic  | 2🩸 |   0   |   6    | Card Kingdom | (NS)Snare |    | No |
+| ![alt](https://i.ibb.co/xq43bXNG/Rudinn.png) | Rudinn | Deck | 0 |   1   |   1    | Card Kingdom | (ATS)Cowardly, Evolve2 | Rudinn Ranger | No |
+| ![alt](https://i.ibb.co/hxtD1bqY/Rudinn-Ranger.png) | Rudinn Ranger | Basic | 1 |   1   |   3    | Card Kingdom | (ATS)Bond | | No |
+| ![alt](https://i.ibb.co/xSMhn6Pt/Ball.png) | Ball | Basic  | 1🩸 |   1   |   2    | Card Kingdom | (NS)Valuable |    | No |
+| ![alt](https://i.ibb.co/yF4BQwn0/Blockler-A.png) | BlocklerA | Basic  | 1🩸 1🦴 |   2   |   2    | Card Kingdom | Mighty Leap |    | No |
+| ![alt](https://ibb.co/S7xSr8FM) | BlocklerB | Basic  | 1🩸 |   0   |   4    | Card Kingdom | Mighty Leap |    | No |
+| ![alt](https://i.ibb.co/NdzXgDXY/Block-Tree.png) | Block Tree| Basic  | 1🩸 2🦴 |   0   |   6    | Card Kingdom, Terrain | (NS)Abstain, (NS)Blood From Stone, Mighty Leap |    | No |
+| ![alt](https://i.ibb.co/fVSBzYnV/Bloxer.png) | Bloxer | Basic  | 2🩸 |   2   |   3    | Card Kingdom | (NS)Landscaper, (NS)Bejeweled |    | No |
+| ![alt](https://i.ibb.co/1t8LZ6mG/Clover.png) | Clover | Basic  | 1🩸 3🦴 |   1   |   6    | Card Kingdom | Trifurcated Strike |    | No |
+| ![alt](https://i.ibb.co/mFDSfFNp/CRound.png) | C. Round | Basic  | 1🩸 |   1   |   3    | Card Kingdom, Canine | (NS)Wavering Strike, (NS)Globetrotter, Evolve4| K. Round | No |
+| ![alt](https://i.ibb.co/1Jpwsj2V/KRound.png) | K. Round | Rare | 1🩸 |   3   |   9    | Card Kingdom, Canine | (NS)Diagonal Strike, (NS)Morph Mover, (NS)Bone Dependent, (ATS)Draw Card | C. Round | No |
+| ![alt](https://i.ibb.co/mF55XHQY/Ponman.png) | Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | Strafe |    | No |
+| ![alt](https://ibb.co/RGtWzpzq) | Dark Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | (NS)Trophy Hunter |    | No |
+| ![alt](https://i.ibb.co/5xFLt4Y9/Sheary.png) | Sheary | Basic  | 2🩸 |   🪞   |   2    | Card Kingdom, Flower Kingdom | (NS)Snip |    | No |
+| ![alt](https://i.ibb.co/LdRbgc65/Hathy.png) | Hathy | Basic  | 1🩸 |   0   |   3    | Card Kingdom | (NS)Bandage Weaver, Evolve2 | Head Hathy | No |
+| ![alt](https://i.ibb.co/wFB93mhk/Head-Hathy.png) | Head Hathy | Basic  | 2🩸 2🦴 |   0   |   5    | Card Kingdom | (NS)Glitterheart, (NS)Healer |    | No |
+| ![alt](https://i.ibb.co/VYwVKp7D/Jigsawry.png) | Jigsawry | Basic  | 2🦴 |   1   |   1    | Card Kingdom | (NS)Coward |    | No |
+| ![alt](https://i.ibb.co/0y5vvQv8/Rabbick.png) | Rabbick | Basic  | 1🩸 |   1   |   3    | Card Kingdom | (NS)Downdraft |    | No |
+| ![alt](https://i.ibb.co/vxQJX9HT/Mr-Elegance.png) | Mr. Elegance | Basic  | 4🦴 |   1   |   3    | Card Kingdom | (NS)Diagonal Strike |    | No |
+| ![alt](https://i.ibb.co/RG8NrcSK/Mr-Society.png) | Mr. Society | Basic  | 5🦴 |   1   |   4    | Card Kingdom | (NS)Home Run |    | No |
+| ![alt](https://i.ibb.co/J0M7Wdk/Royal-Coat-Rack.png) | Royal Coat Rack | Basic  | 2🦴 |   0   |   3    | Card Kingdom, Terrain | (NS)Crusher |    | No |
+| ![alt](https://i.ibb.co/N2CNbZ4x/Goulden-Sam.png) | Goulden Sam | Basic  | 2🩸 |   0   |   6    | Card Kingdom | (NS)Snare |    | No |
 
 ### Main Characters
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| Blank    | Lancer | Rare | 1🩸 2🦴 |   2   |   5    | Card Kingdom | Bone Digger, (NS)Twister | Lancer(Bike) | Yes |
-| Blank    | Lancer(Bike) | N/A | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
-| Blank    | Rouxls Kaard | Rare | 3🩸 |   2   |   6    | Card Kingdom | (NS)Immaculate Form, Annoying, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems |  | Yes |
-| Blank    | King | Rare | 1🩸 2🦴 |   1   |   1    | Card Kingdom | (ATS)Cowardly, Evolve2 |  | Yes |
-| Blank    | Jevil | Rare | 1🩸 2🦴 |   1   |   1    | Card Kingdom, Shadow Crystal | (ATS)Cowardly, Evolve2 |  | Yes |
+| ![alt](https://i.ibb.co/0yh2kX5g/Lancer.png) | Lancer | Rare | 1🩸 2🦴 |   2   |   5    | Card Kingdom | Bone Digger, (NS)Twister | Lancer(Bike) | Yes |
+| ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | N/A | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
+| ![alt](url) | Rouxls Kaard | Rare | 3🩸 |   2   |   6    | Card Kingdom | (NS)Immaculate Form, Annoying, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems |  | Yes |
+| ![alt](https://i.ibb.co/Df8xD8Zg/King.png) | King | Rare | 4🩸 2🦴 |   3   |   8    | Card Kingdom | Bone Digger, (NS)Eternal, (NS)Armortify, (NS)Coward |  | Yes |
+| ![alt](https://i.ibb.co/6c2ZqkNd/Jevil.png) | Jevil | Rare | 3🩸 5🦴 |   1   |   9    | Card Kingdom, Shadow Crystal | (NS)Marcescent, (NS)Revolve, (NS)Sharp Shot |  | Yes |
 
 ### Shop Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
-| Blank    | Seam | Rare | 0 |   1   |   1    | Card Kingdom | (ATS)Cowardly, Evolve2 | Rudinn Ranger | Yes |
-| Blank    | Rouxls Kaard's Shoppe | Rare | 0 |   1   |   1    | Card Kingdom | (ATS)Cowardly, Evolve2 | Rudinn Ranger | Yes |
+| ![alt](https://i.ibb.co/yBWL7MMv/Seam.png) | Seam | Rare | 4🩸 |   1   |   6    | Equipment | (NS)Kin Bearer x6 |  | Yes |
+| ![alt](https://i.ibb.co/zWky5TKw/Rules-Shop.png) | Rouxls Kaard's Shoppe | Rare | 4🩸 |   0   |   8    | Equipment | (NS)Immaculate Form, Annoying, (NS)Kin Bearer x2 |  | Yes |
 
 ### Equipment
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
