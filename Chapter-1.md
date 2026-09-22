@@ -1,5 +1,5 @@
-# THE BEGINNING
-## This is a list of all the cards for the card pack: The Beginning, based off the first chapter of Deltarune
+**THE BEGINNING**
+This is a list of all the cards for the card pack: The Beginning, based off the first chapter of Deltarune
 ### Standard Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
