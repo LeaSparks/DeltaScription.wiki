@@ -14,7 +14,6 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 | ![alt](https://i.ibb.co/nNLQ1N5W/Electro-Dasher.png) | Electro-Dasher | Basic | 2🔋 | 1 | 3  | Cyber World | Hefty |  | No |
 | ![alt](https://i.ibb.co/Hf21crsC/Fommit.png) | Fommit | Basic | 4🔋 | 0 | 5 | Cyber World | (NS)Snapshot |  | No |
 | ![alt](https://i.ibb.co/rGCGjht0/Hacker.png) | Hacker | Basic | 3🔋 | 0 | 3 | Cyber World | (NS)Clawed | Blue Checkmark | No |
-| ![alt](https://i.ibb.co/fVZ4d3Jh/Blue-Checkmark.png) | Blue Checkmark | N/A | 0 | 2 | 2 | Cyber World | (NS)Claw |  | No |
 | ![alt](https://i.ibb.co/x8PbHHGD/Icon-Man.png) | IconMan | Basic | 3🔋 | 1 | 3 | Cyber World | |  | No |
 | ![alt](https://i.ibb.co/cSYJsTdQ/Maus.png) | Maus | Basic | 2🔋 | 1 | 1 | Cyber World | Battery Bearer |  | No |
 | ![alt](https://i.ibb.co/chMB8zZ0/Mauswheel.png) | Mauswheel | Basic | 4🔋 | 3 | 3 | Cyber World | Battery Bearer, Strafe |  | No |
@@ -30,10 +29,16 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 | ![alt](https://i.ibb.co/21Nd3yNT/Virovirokun.png) | Virovirokun | Basic | 3🔋 | 1 | 4 | Cyber World | (NS)Toxic, (NS)Malware | | No |
 
 
-
 ### Main Characters
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/5Wt37qP6/Queen.png) | Queen | Rare | 3🩸 5🔋 | 3 | 7 | Cyber World | (NS)Supercharge, Blue Mox, Dam Builder | Wires | Yes |
+| ![alt](https://i.ibb.co/mxpgzGN/GIGAQueen.png) | GIGA Queen | Rare | 1🩸 5🔋 🔵 | 0 | 16 | Cyber World | (NS)Clawed, (NS)Giant, (NS)Frail Latch | GIGA Arm (Left), GIGA Arm (Right)| Yes |
+| ![alt](https://i.ibb.co/5Xz3nP5j/Ultima-Thrash-Machine.png) | UltimaThrash Machine | Rare | 2🩸 6🔋 🔵 | 0 | 16 | Cyber World | (NS)Clawed, (NS)Giant, (NS)Sturdy | ULTIMA Arm Left, ULTIMA Arm Right| Yes |
+| ![alt](https://i.ibb.co/Xr0tGykG/Spamton.png) | Spamton | Rare | 1🩸 2🦴 4🔋 | 3 | 7 | Cyber World, Cat | (NS)Legion, Made of Stone | Pipis | Yes |
+| ![alt](https://i.ibb.co/DHnK96bf/Spamton-NEO.png) | Spamton NEO | Rare | 3🩸 5🔋 | 3 | 7 | Cyber World, Cat, Shadow Crystal | (NS)Batch Delete, (NS)Circuit Maker, (NS)Repulsive When Powered, Flying, Null Conduit | | Yes |
+
+
 
 ### Shop Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
@@ -41,6 +46,21 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 | ![alt](https://i.ibb.co/k64rRpyp/Sweet.png) | Sweet | Basic | 1🦴 3🔋 |   1   |   2    | Cyber World | (NS)Powered Quills, (NS)Meaningless Bond | | Yes |
 | ![alt](https://i.ibb.co/QjtkgLmY/Capn.png) | Cap'n | Basic | 1🦴 3🔋 |   2   |   1    | Cyber World | Heal Conduit | | Yes |
 | ![alt](https://i.ibb.co/tPsFYfvM/Cakes.png) | K_K | Basic | 2🦴 4🔋 |   2   |   4    | Cyber World | (NS)Hot Conduit | | Yes |
+| ![alt](https://i.ibb.co/whw16vK6/Swatch.png) | Swatch | Rare | 2🩸 2🔋 | 1 | 5 | Equipment | (NS)Artistic License, (NS)Copier, (NS)Kin Bearer x2 | | Yes |
+
+
+### Token Cards
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/fVZ4d3Jh/Blue-Checkmark.png) | Blue Checkmark | N/A | 0 | 2 | 2 | Cyber World | (NS)Claw |  | No |
+| ![alt](https://i.ibb.co/WWJxhxxM/Wires.png) | Queen's Wires | N/A | 4🔋 | 2 | 1 | Cyber World | (NS)Snare, Evolve1 | Queen's Werewires | No |
+| ![alt](https://i.ibb.co/gMtYSvHb/Werewire.png) | Queen's Werewires | N/A | 0 | 2 | 5 | Cyber World | Evolve1 | Werewerewire | No |
+| ![alt](https://i.ibb.co/XZ4kF1wZ/Giga-Arm-Left.png) | GIGA Arm (Left) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Left |  | No |
+| ![alt](https://i.ibb.co/xqpnxMVw/Giga-Arm-Right.png) | GIGA Arm (Right) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Right |  | No |
+| ![alt](https://i.ibb.co/1fRnhR8d/Ultima-Thrash-Arm-Left.png) | ULTIMA Arm (Left) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Left |  | No |
+| ![alt](https://i.ibb.co/gL7z3MvJ/Ultima-Thrash-Arm-Right.png) | ULTIMA Arm (Right) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Right |  | No |
+| ![alt](https://i.ibb.co/rfpNmpcQ/Pipis.png) | Pipis | N/A | 1🔋 | 1 | 1 | Cyber World | (ATS)Toxin Sickening, (NS)Frail Sacrifice, Morsel |  | No |
+
 
 ### Equipment
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
