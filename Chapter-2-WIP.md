@@ -3,29 +3,29 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 ### Standard Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Plugboy | Basic  | 0 |   1   |   1    | Cyber World | (NS)Venator, Null Conduit | Werewire | No |
-| ![alt](https://i.ibb.co/gMtYSvHb/Werewire.png) | Werewire | Basic  | 1🩸 1🔋 |   2   |   3    | Cyber World | Evolve2, Null Conduit | Werewerewire | No |
-| ![alt](https://i.ibb.co/hFwJbXMh/Werewerewire.png) | Werewerewire | Basic  | 2🩸 3🔋 |   4   |   6    | Cyber World | (NS)Vampiric, Cell Buff Self, Null Conduit |  | No |
+| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Plugboy | Basic | 0 |   1   |   1    | Cyber World | (NS)Venator, Null Conduit | Werewire | No |
+| ![alt](https://i.ibb.co/gMtYSvHb/Werewire.png) | Werewire | Basic | 1🩸 1🔋 |   2   |   3    | Cyber World | Evolve2, Null Conduit | Werewerewire | No |
+| ![alt](https://i.ibb.co/hFwJbXMh/Werewerewire.png) | Werewerewire | Basic | 2🩸 3🔋 |   4   |   6    | Cyber World | (NS)Vampiric, Cell Buff Self, Null Conduit |  | No |
+| ![alt](https://i.ibb.co/LzPbHDsr/Addison-Anything.png) | Addison (Anything) | Basic | 2🔋 | 1 | 1 | Cyber World | Amorphus | | No |
+| ![alt](https://i.ibb.co/3mjgC49m/Addison-Gem-Power.png) | Addison (GemPower) | Basic | 2🔋 | 0 | 2 | Cyber World | Gem Animator | | No |
+| ![alt](https://i.ibb.co/prQ9QM1r/Addison-Health.png) | Addison (Health)   | Basic | 2🔋 | 1 | 1  | Cyber World | (NS)Bandage Weaver| | No |
+| ![alt](https://i.ibb.co/V0M5LrHN/Addison-Power.png) | Addison (Power)    | Basic | 2🔋 | 0 | 2  | Cyber World | Leader | | No |
+| ![alt](https://i.ibb.co/ynw2J1Nj/Starwalker.png) | Ambyu-Lance | Basic | 3🔋 | 2 | 4  | Cyber World | (NS)Regenerator, Heal Conduit |  | No |
 
 
-| ![alt](https://i.ibb.co/xq43bXNG/Rudinn.png) | Addison (Anything) | Deck | 0 |   1   |   1    | Cyber World | (ATS)Cowardly, Evolve2 | Rudinn Ranger | No |
+
 
 
 ### Main Characters
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/ynw2J1Nj/Starwalker.png) | Starwalker | Basic  | 2🩸 1🦴 |   2   |   3    | Card Kingdom | (NS)Fowl Play, Evolve4 | Final Starwalker | Yes |
-| ![alt](https://i.ibb.co/0yh2kX5g/Lancer.png) | Lancer | Rare | 1🩸 2🦴 |   2   |   5    | Card Kingdom | Bone Digger, (NS)Twister | Lancer(Bike) | Yes |
-| ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | N/A | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
-| ![alt](https://i.ibb.co/S7R0zp8x/Rouxls-Kaard.png) | Rouxls Kaard | Rare | 3🩸 |   2   |   6    | Card Kingdom | (NS)Immaculate Form, Annoying, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems |  | Yes |
-| ![alt](https://i.ibb.co/Df8xD8Zg/King.png) | King | Rare | 4🩸 2🦴 |   (NS)🎲   |   8    | Card Kingdom | Bone Digger, (NS)Eternal, (NS)Armortify, (NS)Coward |  | Yes |
-| ![alt](https://i.ibb.co/6c2ZqkNd/Jevil.png) | Jevil | Rare | 3🩸 5🦴 |   1   |   9    | Card Kingdom, Shadow Crystal | (NS)Marcescent, (NS)Revolve, (NS)Sharp Shot |  | Yes |
 
 ### Shop Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/yBWL7MMv/Seam.png) | Seam | Rare | 4🩸 |   1   |   6    | Equipment | (NS)Kin Bearer x6 |  | Yes |
-| ![alt](https://i.ibb.co/zWky5TKw/Rules-Shop.png) | Rouxls Kaard's Shoppe | Rare | 4🩸 |   0   |   8    | Equipment | (NS)Immaculate Form, Annoying, (NS)Kin Bearer x2 |  | Yes |
+| ![alt](https://i.ibb.co/k64rRpyp/Sweet.png) | Sweet | Basic | 1🦴 3🔋 |   1   |   2    | Cyber World | (NS)Powered Quills, (NS)Meaningless Bond | | Yes |
+| ![alt](https://i.ibb.co/QjtkgLmY/Capn.png) | Cap'n | Basic | 1🦴 3🔋 |   2   |   1    | Cyber World | Heal Conduit | | Yes |
+| ![alt](https://i.ibb.co/tPsFYfvM/Cakes.png) | K_K | Basic | 2🦴 4🔋 |   2   |   4    | Cyber World | (NS)Hot Conduit | | Yes |
 
 ### Equipment
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
