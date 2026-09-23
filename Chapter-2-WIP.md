@@ -20,9 +20,14 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 | ![alt](https://i.ibb.co/chMB8zZ0/Mauswheel.png) | Mauswheel | Basic | 4🔋 | 3 | 3 | Cyber World | Battery Bearer, Strafe |  | No |
 | ![alt](https://i.ibb.co/j9Ss617T/Nubert.png) | Nubert | Basic | 2🔋 | 1 | 2 | Cyber World | Mighty Leap |  | No |
 | ![alt](https://i.ibb.co/DfsBXN5X/Trashy.png) | Trashy | Rare | 3🔋 | 1 | 3 | Cyber World | Annoying |  | No |
-
-
-
+| ![alt](https://i.ibb.co/HTDh4y2r/Poppup.png) | Poppup | Basic | 1🩸 2🔋 | 2 | 4 | Cyber World | Amorphus, Waterborne, (ATS)Submerged Ambush |  | No |
+| ![alt](https://i.ibb.co/gMNncVrc/Queen-Pot.png) | Queen Pot | Basic | 3🔋 | 0 | 1 | Cyber World, Terrain | Frozen Away | Swatchling (Red) | No |
+| ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Red) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Orange Mox | Swatchling (Blue) | No |
+| ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Blue) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Blue Mox | Swatchling (Green) | No |
+| ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Green) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Green Mox | Swatchling (Red) | No |
+| ![alt](https://i.ibb.co/Y4XCgqMS/Tasque-Manager.png) | Tasque Manager | Basic | 2🦴 5🔋 | 2 | 5 | Cat | (ATS)Tribe Attack, (ATS)Tribe Health, (ATS)Tribe Tutor |  | Yes |
+| ![alt](https://i.ibb.co/9kKDw5fh/Tasque.png) | Tasque | Basic | 1🔋 | 1 | 1 | Cyber World, Cat | (NS)Spurred |  | No |
+| ![alt](https://i.ibb.co/21Nd3yNT/Virovirokun.png) | Virovirokun | Basic | 3🔋 | 1 | 4 | Cyber World | (NS)Toxic, (NS)Malware | | No |
 
 
 
