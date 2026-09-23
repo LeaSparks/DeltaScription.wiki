@@ -3,7 +3,7 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 ### Standard Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Plugboy | Basic | 0 |   1   |   1    | Cyber World | (NS)Venator, Null Conduit | Werewire | No |
+| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Plugboy | Deck | 0 |   1   |   1    | Cyber World | (NS)Venator, Null Conduit | Werewire | No |
 | ![alt](https://i.ibb.co/gMtYSvHb/Werewire.png) | Werewire | Basic | 1🩸 1🔋 |   2   |   3    | Cyber World | Evolve2, Null Conduit | Werewerewire | No |
 | ![alt](https://i.ibb.co/hFwJbXMh/Werewerewire.png) | Werewerewire | Basic | 2🩸 3🔋 |   4   |   6    | Cyber World | (NS)Vampiric, Cell Buff Self, Null Conduit |  | No |
 | ![alt](https://i.ibb.co/LzPbHDsr/Addison-Anything.png) | Addison (Anything) | Basic | 2🔋 | 1 | 1 | Cyber World | Amorphus | | No |
