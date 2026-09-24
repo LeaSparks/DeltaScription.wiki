@@ -44,7 +44,7 @@ This is a list of all the cards for the card pack: The Prophecy, based off the f
 ### Token Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/k2n91DMM/Jackenstein-Darkness.png) | Jackenstein (Darkness) | N/A | 3🩸 🔶 | 3 | 8 | Prophecy | (NS)Transformer | Jackenstein | Yes |
+| ![alt](https://i.ibb.co/k2n91DMM/Jackenstein-Darkness.png) | Jackenstein (Darkness) | N/A | 3🩸 🔶 | 3 | 8 | Prophecy | (NS)Transformer, Repulsive | Jackenstein | Yes |
 | ![alt](https://i.ibb.co/vxdTJKrq/Titan-Spawn-A.png) | Titanspawn (Common) | N/A | 0 |   1   | 2 | Titanspawn | (NS)Docile |  | No |
 | ![alt](https://i.ibb.co/hFnRXXTp/Titan-Spawn-B.png) | Titanspawn (Rare) | N/A | 0 |   2   | 4 | Titanspawn | (NS)Docile, (NS)Blood Guzzler |  | No |
 
