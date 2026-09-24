@@ -27,35 +27,27 @@ This is a list of all the cards for the card pack: The Prophecy, based off the f
 ### Main Characters
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/bgbNz65v/Winglade.png) | Old Man | Rare | 2🩸 ![](https://i.ibb.co/VWVDRqCM/Mox-Green.png) | 1 | 6 | Prophecy | Great Mox, (NS)Call To Arms, (NS)Unhammerable |  | Yes |
-| ![alt](https://i.ibb.co/bgbNz65v/Winglade.png) | Hammer Of Justice | Rare | 1🩸 🔵 ![](https://i.ibb.co/VWVDRqCM/Mox-Green.png) 🔶 | 2 | 8  | Prophecy | (NS)Omni Guardian, Burrower, Bifurcated Strike, (NS)Unhammerable |  | Yes |
-| ![alt](https://i.ibb.co/bgbNz65v/Winglade.png) | Sound Of Justice  | Rare | 4🩸 | 4 | 8 | Prophecy | (NS)Cleaving |  | Yes |
-| ![alt](https://i.ibb.co/bgbNz65v/Winglade.png) | Jackenstein | Rare | 🔶 | 2 | 2 | Prophecy | (NS)Cleaving |  | Yes |
-| ![alt](https://i.ibb.co/bgbNz65v/Winglade.png) | YOUR TAKING TOO LONG | Basic | 🔶 | 2 | 2 | Prophecy | (NS)Cleaving |  | Yes |
-| ![alt](https://i.ibb.co/bgbNz65v/Winglade.png) | Titan | Rare | 🔶 | 2 | 2 | Prophecy | (NS)Cleaving |  | Yes |
+| ![alt](https://i.ibb.co/kspbDVyX/Old-Man.png) | Old Man | Rare | 2🩸 ![](https://i.ibb.co/VWVDRqCM/Mox-Green.png) | 1 | 6 | Prophecy | Great Mox, (NS)Call To Arms, (NS)Unhammerable |  | Yes |
+| ![alt](https://i.ibb.co/bRMSws7Y/Hammer-Of-Justice.png) | Hammer Of Justice | Rare | 1🩸 🔵 ![](https://i.ibb.co/VWVDRqCM/Mox-Green.png) 🔶 | 2 | 8  | Prophecy | (NS)Omni Guardian, Burrower, Bifurcated Strike, (NS)Unhammerable |  | Yes |
+| ![alt](https://i.ibb.co/QjqKwjYj/Sound-Of-Justice.png) | Sound Of Justice  | Rare | 4🩸 | 4 | 8 | Prophecy, Terrain | (NS)Snakebite, (NS)Diagonal Strike, Burrower |  | Yes |
+| ![alt](https://i.ibb.co/x8sWJjQh/Jackenstein.png) | Jackenstein | Rare | 3🩸 🔶 | 3 | 8 | Prophecy | (NS)Transformer | Jackenstein (Darkness) | Yes |
+| ![alt](https://i.ibb.co/F4F1tYs3/YOURTAKINGTOOLONG.png) | YOUR TAKING TOO LONG | Basic | 🔶 | 10 | 10 | Prophecy | Omni Strike, (NS)Doomed1, Overclocked |  | No |
+| ![alt](https://i.ibb.co/Txh1TM4c/Titan.png) | Titan | Rare | 6🩸 6🦴 🔵 ![](https://i.ibb.co/VWVDRqCM/Mox-Green.png) 🔶 | 1 | 22 | Titanspawn, Uncuttable, Terrain | (NS)Annihilation, (NS)Docile, (NS)Enraged, (NS)Giant, (NS)Rupture, (NS)Kindred, (NS)Gooey, Mighty Leap |  | Yes |
 
 
 
 ### Shop Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/k64rRpyp/Sweet.png) | Sweet | Basic | 1🦴 3🔋 |   1   |   2    | Cyber World | (NS)Powered Quills, (NS)Meaningless Bond | | Yes |
-| ![alt](https://i.ibb.co/QjtkgLmY/Capn.png) | Cap'n | Basic | 1🦴 3🔋 |   2   |   1    | Cyber World | Heal Conduit | | Yes |
-| ![alt](https://i.ibb.co/tPsFYfvM/Cakes.png) | K_K | Basic | 2🦴 4🔋 |   2   |   4    | Cyber World | (NS)Hot Conduit | | Yes |
-| ![alt](https://i.ibb.co/whw16vK6/Swatch.png) | Swatch | Rare | 2🩸 2🔋 | 1 | 5 | Equipment | (NS)Artistic License, (NS)Copier, (NS)Kin Bearer x2 | | Yes |
 
 
 ### Token Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/fVZ4d3Jh/Blue-Checkmark.png) | Blue Checkmark | N/A | 0 | 2 | 2 | Cyber World | (NS)Claw |  | No |
-| ![alt](https://i.ibb.co/WWJxhxxM/Wires.png) | Queen's Wires | N/A | 4🔋 | 2 | 1 | Cyber World | (NS)Snare, Evolve1 | Queen's Werewires | No |
-| ![alt](https://i.ibb.co/gMtYSvHb/Werewire.png) | Queen's Werewires | N/A | 0 | 2 | 5 | Cyber World | Evolve1 | Werewerewire | No |
-| ![alt](https://i.ibb.co/XZ4kF1wZ/Giga-Arm-Left.png) | GIGA Arm (Left) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Left |  | No |
-| ![alt](https://i.ibb.co/xqpnxMVw/Giga-Arm-Right.png) | GIGA Arm (Right) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Right |  | No |
-| ![alt](https://i.ibb.co/1fRnhR8d/Ultima-Thrash-Arm-Left.png) | ULTIMA Arm (Left) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Left |  | No |
-| ![alt](https://i.ibb.co/gL7z3MvJ/Ultima-Thrash-Arm-Right.png) | ULTIMA Arm (Right) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Right |  | No |
-| ![alt](https://i.ibb.co/rfpNmpcQ/Pipis.png) | Pipis | N/A | 1🔋 | 1 | 1 | Cyber World | (ATS)Toxin Sickening, (NS)Frail Sacrifice, Morsel |  | No |
+| ![alt](https://i.ibb.co/k2n91DMM/Jackenstein-Darkness.png) | Jackenstein (Darkness) | N/A | 3🩸 🔶 | 3 | 8 | Prophecy | (NS)Transformer | Jackenstein | Yes |
+| ![alt](https://i.ibb.co/vxdTJKrq/Titan-Spawn-A.png) | Titanspawn (Common) | N/A | 0 |   1   | 2 | Titanspawn | (NS)Docile |  | No |
+| ![alt](https://i.ibb.co/hFnRXXTp/Titan-Spawn-B.png) | Titanspawn (Rare) | N/A | 0 |   2   | 4 | Titanspawn | (NS)Docile, (NS)Blood Guzzler |  | No |
+
 
 
 ### Equipment
