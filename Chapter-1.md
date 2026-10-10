@@ -38,8 +38,8 @@ This is a list of all the cards for the card pack: The Beginning, based off the 
 ### Shop Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/yBWL7MMv/Seam.png) | Seam | Rare | 4🩸 |   1   |   6    | Equipment | (NS)Kin Bearer x6 |  | Yes |
-| ![alt](https://i.ibb.co/zWky5TKw/Rules-Shop.png) | Rouxls Kaard's Shoppe | Rare | 4🩸 |   0   |   8    | Equipment | (NS)Immaculate Form, Annoying, (NS)Kin Bearer x2 |  | Yes |
+| ![alt](https://i.ibb.co/yBWL7MMv/Seam.png) | Seam | Rare | 4🩸 | 1 | 6 | Card Kingdom | (NS)Mason x4, (NS)PackRatEater | DeltaSeamShop | Yes |
+| ![alt](https://i.ibb.co/zWky5TKw/Rules-Shop.png) | Rouxls Kaard's Shoppe | Rare | 4🩸 | 0 | 8 | Card Kingdom | (NS)Immaculate Form, (NS)Mason x2, Annoying | DeltaRulesShop | Yes |
 
 ### Token Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
@@ -49,8 +49,8 @@ This is a list of all the cards for the card pack: The Beginning, based off the 
 ### Equipment
 | Portrait | Name | Cost | Power | Health | Tribes | Sigils | Source | MC |
 |----------|------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt]() | Amber Card | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, Armored | Rouxls Kaard's Shoppe, Seam | No |
-| ![alt]() | Brave Ax | 3🦴 | 2 | 0 | Equipment | (ATS)Parasite, (NS)Spurred | Rouxls Kaard's Shoppe | No |
+| ![alt]() | Amber Card | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, Armored | DeltaRulesShop, DeltaSeamShop | No |
+| ![alt]() | Brave Ax | 3🦴 | 2 | 0 | Equipment | (ATS)Parasite, (NS)Spurred | DeltaRulesShop | No |
 | ![alt]() | Dainty Scarf | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (NS)Bandage Weaver | None | No |
 | ![alt]() | Devilsknife | 1🦴 | 5 | 0 | Equipment | (ATS)Parasite, (NS)Vampiric, (NS)Revolve | None | No |
 | ![alt]() | Dice Brace | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell | None | No |
@@ -59,6 +59,6 @@ This is a list of all the cards for the card pack: The Beginning, based off the 
 | ![alt]() | Mane Ax | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite | None | No |
 | ![alt]() | Ragger | 2🦴 | 2 | 0 | Equipment | (ATS)Parasite | None | No |
 | ![alt]() | Red Scarf | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (NS)Fire Resistant | None | No |
-| ![alt]() | SpookySword |  2🦴 | 2 | 0 | Equipment | (ATS)Parasite | Seam | No |
+| ![alt]() | SpookySword |  2🦴 | 2 | 0 | Equipment | (ATS)Parasite | DeltaSeamShop | No |
 | ![alt]() | White Ribbon | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell | None | No |
 | ![alt]() | Wood Blade | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite | None | No |
