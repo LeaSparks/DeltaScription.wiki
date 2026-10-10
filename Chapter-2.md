@@ -1,9 +1,24 @@
-**A Cyber's World**
+# A Cyber's World
 This is a list of all the cards for the card pack: A Cyber's World, based off the second chapter of Deltarune 
-### Standard Cards
+
+### Side Deck Cards
+Side Deck Cards are Cards that are only available in the Side Deck Selector.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Plugboy | Deck | 0 |   1   |   1    | Cyber World | (NS)Venator, Null Conduit | Werewire | No |
+
+
+### Starter Deck Exclusive Cards
+Trade Only Cards are Cards that are only available by selecting a specific Starting Deck, like the Hydra Egg.
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | This Deck has no Starter Deck Exclusive Cards! | | |   |   | |  |  | |
+
+
+### Standard Cards
+Standard Cards are Cards that are available everywhere a normal card would be, including Trade Pelts, Cost Choice, Tribe Choice, Card Choice, The Prospector Event, Mule, Deck Trial and the Trader Fight.
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/gMtYSvHb/Werewire.png) | Werewire | Basic | 1🩸 1🔋 |   2   |   3    | Cyber World | Evolve2, Null Conduit | Werewerewire | No |
 | ![alt](https://i.ibb.co/hFwJbXMh/Werewerewire.png) | Werewerewire | Basic | 2🩸 3🔋 |   4   |   6    | Cyber World | (NS)Vampiric, Cell Buff Self, Null Conduit |  | No |
 | ![alt](https://i.ibb.co/LzPbHDsr/Addison-Anything.png) | Addison (Anything) | Basic | 2🔋 | 1 | 1 | Cyber World | Amorphus | | No |
@@ -29,7 +44,15 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 | ![alt](https://i.ibb.co/21Nd3yNT/Virovirokun.png) | Virovirokun | Basic | 3🔋 | 1 | 4 | Cyber World | (NS)Toxic, (NS)Malware | | No |
 
 
-### Main Characters
+### Trade Only Cards
+Trade Only Cards are Cards that are only available at the Trade Pelts and the Trader Fight.
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | This Deck has no Trade Only Cards! | | |   |   | |  |  | |
+
+
+### Unique Cards
+Unique Cards are Cards that are 1 of 1, and you cannot have multiple, these are often banned from Sigil Transfer.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/5Wt37qP6/Queen.png) | Queen | Rare | 3🩸 5🔋 | 3 | 7 | Cyber World | (NS)Supercharge, Blue Mox, Dam Builder | Wires | Yes |
@@ -39,8 +62,8 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 | ![alt](https://i.ibb.co/DHnK96bf/Spamton-NEO.png) | Spamton NEO | Rare | 3🩸 5🔋 | 3 | 7 | Cyber World, Cat, Shadow Crystal | (NS)Batch Delete, (NS)Circuit Maker, (NS)Repulsive When Powered, Flying, Null Conduit | | Yes |
 
 
-
 ### Shop Cards
+Shop Cards are Cards that create Equipment Cards.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/k64rRpyp/Sweet.png) | Sweet | Basic | 1🦴 3🔋 |   1   |   2    | Cyber World | (NS)Powered Quills, (NS)Meaningless Bond | | Yes |
@@ -50,18 +73,18 @@ This is a list of all the cards for the card pack: A Cyber's World, based off th
 
 
 ### Token Cards
+Token Cards are Cards created by other Cards.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/fVZ4d3Jh/Blue-Checkmark.png) | Blue Checkmark | N/A | 0 | 2 | 2 | Cyber World | (NS)Claw |  | No |
-| ![alt](https://i.ibb.co/WWJxhxxM/Wires.png) | Queen's Wires | N/A | 4🔋 | 2 | 1 | Cyber World | (NS)Snare, Evolve1 | Queen's Werewires | No |
-| ![alt](https://i.ibb.co/gMtYSvHb/Werewire.png) | Queen's Werewires | N/A | 0 | 2 | 5 | Cyber World | Evolve1 | Werewerewire | No |
-| ![alt](https://i.ibb.co/XZ4kF1wZ/Giga-Arm-Left.png) | GIGA Arm (Left) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Left |  | No |
-| ![alt](https://i.ibb.co/xqpnxMVw/Giga-Arm-Right.png) | GIGA Arm (Right) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Right |  | No |
-| ![alt](https://i.ibb.co/1fRnhR8d/Ultima-Thrash-Arm-Left.png) | ULTIMA Arm (Left) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Left |  | No |
-| ![alt](https://i.ibb.co/gL7z3MvJ/Ultima-Thrash-Arm-Right.png) | ULTIMA Arm (Right) | N/A | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Right |  | No |
-| ![alt](https://i.ibb.co/rfpNmpcQ/Pipis.png) | Pipis | N/A | 1🔋 | 1 | 1 | Cyber World | (ATS)Toxin Sickening, (NS)Frail Sacrifice, Morsel |  | No |
+| ![alt](https://i.ibb.co/fVZ4d3Jh/Blue-Checkmark.png) | Blue Checkmark | Token | 0 | 2 | 2 | Cyber World | (NS)Claw |  | No |
+| ![alt](https://i.ibb.co/WWJxhxxM/Wires.png) | Queen's Wires | Token | 4🔋 | 2 | 1 | Cyber World | (NS)Snare, Evolve1 | Queen's Werewires | No |
+| ![alt](https://i.ibb.co/gMtYSvHb/Werewire.png) | Queen's Werewires | Token | 0 | 2 | 5 | Cyber World | Evolve1 | Werewerewire | No |
+| ![alt](https://i.ibb.co/XZ4kF1wZ/Giga-Arm-Left.png) | GIGA Arm (Left) | Token | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Left |  | No |
+| ![alt](https://i.ibb.co/xqpnxMVw/Giga-Arm-Right.png) | GIGA Arm (Right) | Token | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Right |  | No |
+| ![alt](https://i.ibb.co/1fRnhR8d/Ultima-Thrash-Arm-Left.png) | ULTIMA Arm (Left) | Token | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Left |  | No |
+| ![alt](https://i.ibb.co/gL7z3MvJ/Ultima-Thrash-Arm-Right.png) | ULTIMA Arm (Right) | Token | 0 | 2 | 6 | Cyber World, Terrain | (NS)Claw, (NS)Sweeping Strike Right |  | No |
+| ![alt](https://i.ibb.co/rfpNmpcQ/Pipis.png) | Pipis | Token | 1🔋 | 1 | 1 | Cyber World | (ATS)Toxin Sickening, (NS)Frail Sacrifice, Morsel |  | No |
 
-
-### Equipment
+### Equipment Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
