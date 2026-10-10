@@ -8,6 +8,8 @@ This is a list of all the cards for the card pack: DELTASCRIPTION CORE.
 | ![alt]() | Tree | Trader | 6🩸 |  | 66 | Terrain | (ATS)Draw Card, Mighty Leap, Sentry | Egg | No |
 
 ### Rare Cards
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt]() | IMG_FRIEND | Rare | 3🩸 6🦴 | 6 | 6 | Cat, KillsSurvivors, Uncuttable  | SteelTrap, Loose Tail | Tail of Hell | No |
 | ![alt]() | DEVICE_NULL | Rare | 1🩸 |  |  | | (NS)Face To Face |  | No |
 | ![alt]() | The Roaring Knight | Rare | 2🩸 12🦴 | 1 | 25 | Hooved, Shadow Crystal | (NS)Sharper Quills, DoubleStrike |  | Yes |
