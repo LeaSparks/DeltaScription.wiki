@@ -47,18 +47,18 @@ This is a list of all the cards for the card pack: The Beginning, based off the 
 | ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | N/A | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
 
 ### Equipment
-| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
-|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt]() | Amber Card | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, Armored |  | No |
-| ![alt]() | Brave Ax | N/A | 3🦴 | 2 | 0 | Equipment | (ATS)Parasite, (NS)Spurred |  | No |
-| ![alt]() | Dainty Scarf | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (NS)Bandage Weaver |  | No |
-| ![alt]() | Devilsknife | N/A | 1🦴 | 5 | 0 | Equipment | (ATS)Parasite, (NS)Vampiric, (NS)Revolve |  | No |
-| ![alt]() | Dice Brace | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell |  | No |
-| ![alt]() | Iron Shackle | N/A | 2🦴 | 1 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell |  | No |
-| ![alt]() | Jevilstail | N/A | 3🦴 | 2 | 0 | Equipment | (ATS)Parasite, (NS)Bandage Weaver, (NS)Revolve, Armored |  | No |
-| ![alt]() | Mane Ax | N/A | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite |  | No |
-| ![alt]() | Ragger | N/A | 2🦴 | 2 | 0 | Equipment | (ATS)Parasite |  | No |
-| ![alt]() | Red Scarf | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (NS)Fire Resistant |  | No |
-| ![alt]() | SpookySword | N/A | 2🦴 | 2 | 0 | Equipment | (ATS)Parasite |  | No |
-| ![alt]() | White Ribbon | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell |  | No |
-| ![alt]() | Wood Blade | N/A | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite |  | No |
+| Portrait | Name | Cost | Power | Health | Tribes | Sigils | Source | MC |
+|----------|------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | Amber Card | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, Armored | Rouxls Kaard's Shoppe, Seam | No |
+| ![alt]() | Brave Ax | 3🦴 | 2 | 0 | Equipment | (ATS)Parasite, (NS)Spurred | Rouxls Kaard's Shoppe | No |
+| ![alt]() | Dainty Scarf | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (NS)Bandage Weaver | None | No |
+| ![alt]() | Devilsknife | 1🦴 | 5 | 0 | Equipment | (ATS)Parasite, (NS)Vampiric, (NS)Revolve | None | No |
+| ![alt]() | Dice Brace | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell | None | No |
+| ![alt]() | Iron Shackle | 2🦴 | 1 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell | None | No |
+| ![alt]() | Jevilstail | 3🦴 | 2 | 0 | Equipment | (ATS)Parasite, (NS)Bandage Weaver, (NS)Revolve, Armored | None | No |
+| ![alt]() | Mane Ax | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite | None | No |
+| ![alt]() | Ragger | 2🦴 | 2 | 0 | Equipment | (ATS)Parasite | None | No |
+| ![alt]() | Red Scarf | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (NS)Fire Resistant | None | No |
+| ![alt]() | SpookySword |  2🦴 | 2 | 0 | Equipment | (ATS)Parasite | Seam | No |
+| ![alt]() | White Ribbon | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell | None | No |
+| ![alt]() | Wood Blade | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite | None | No |
