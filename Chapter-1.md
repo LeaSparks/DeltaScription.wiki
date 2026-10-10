@@ -44,7 +44,7 @@ This is a list of all the cards for the card pack: The Beginning, based off the 
 ### Token Cards
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | N/A | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
+| ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | Token | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
 
 ### Equipment
 | Portrait | Name | Cost | Power | Health | Tribes | Sigils | Source | MC |
