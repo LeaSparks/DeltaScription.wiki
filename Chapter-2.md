@@ -12,7 +12,7 @@ Side Deck Cards are Cards that are only available in the Side Deck Selector.
 Trade Only Cards are Cards that are only available by selecting a specific Starting Deck, like the Hydra Egg.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt]() | This Deck has no Starter Deck Exclusive Cards! | | |   |   | |  |  | |
+| | This Deck has no Starter Deck Exclusive Cards! | | | | | | | | |
 
 
 ### Standard Cards
@@ -39,7 +39,6 @@ Standard Cards are Cards that are available everywhere a normal card would be, i
 | ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Red) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Orange Mox | Swatchling (Blue) | No |
 | ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Blue) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Blue Mox | Swatchling (Green) | No |
 | ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Green) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Green Mox | Swatchling (Red) | No |
-| ![alt](https://i.ibb.co/Y4XCgqMS/Tasque-Manager.png) | Tasque Manager | Basic | 2🦴 5🔋 | 2 | 5 | Cat | (ATS)Tribe Attack, (ATS)Tribe Health, (ATS)Tribe Tutor |  | Yes |
 | ![alt](https://i.ibb.co/9kKDw5fh/Tasque.png) | Tasque | Basic | 1🔋 | 1 | 1 | Cyber World, Cat | (NS)Spurred |  | No |
 | ![alt](https://i.ibb.co/21Nd3yNT/Virovirokun.png) | Virovirokun | Basic | 3🔋 | 1 | 4 | Cyber World | (NS)Toxic, (NS)Malware | | No |
 
@@ -48,13 +47,14 @@ Standard Cards are Cards that are available everywhere a normal card would be, i
 Trade Only Cards are Cards that are only available at the Trade Pelts and the Trader Fight.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt]() | This Deck has no Trade Only Cards! | | |   |   | |  |  | |
+| | This Deck has no Trade Only Cards! | | | | | | | | |
 
 
 ### Unique Cards
 Unique Cards are Cards that are 1 of 1, and you cannot have multiple, these are often banned from Sigil Transfer.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/Y4XCgqMS/Tasque-Manager.png) | Tasque Manager | Basic | 2🦴 5🔋 | 2 | 5 | Cat | (ATS)Tribe Attack, (ATS)Tribe Health, (ATS)Tribe Tutor |  | Yes |
 | ![alt](https://i.ibb.co/5Wt37qP6/Queen.png) | Queen | Rare | 3🩸 5🔋 | 3 | 7 | Cyber World | (NS)Supercharge, Blue Mox, Dam Builder | Wires | Yes |
 | ![alt](https://i.ibb.co/mxpgzGN/GIGAQueen.png) | GIGA Queen | Rare | 1🩸 5🔋 🔵 | 0 | 16 | Cyber World | (NS)Clawed, (NS)Giant, (NS)Frail Latch | GIGA Arm (Left), GIGA Arm (Right)| Yes |
 | ![alt](https://i.ibb.co/5Xz3nP5j/Ultima-Thrash-Machine.png) | UltimaThrash Machine | Rare | 2🩸 6🔋 🔵 | 0 | 16 | Cyber World | (NS)Clawed, (NS)Giant, (NS)Sturdy | ULTIMA Arm Left, ULTIMA Arm Right| Yes |
@@ -86,5 +86,6 @@ Token Cards are Cards created by other Cards.
 | ![alt](https://i.ibb.co/rfpNmpcQ/Pipis.png) | Pipis | Token | 1🔋 | 1 | 1 | Cyber World | (ATS)Toxin Sickening, (NS)Frail Sacrifice, Morsel |  | No |
 
 ### Equipment Cards
+Equipment Cards are Cards that are placed on other Cards to buff them.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
