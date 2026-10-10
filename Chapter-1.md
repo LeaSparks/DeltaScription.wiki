@@ -87,3 +87,5 @@ Equipment Cards are Cards that are placed on other Cards to buff them.
 | ![alt]() | SpookySword |  2🦴 | 2 | 0 | Equipment | (ATS)Parasite | DeltaSeamShop | No |
 | ![alt]() | White Ribbon | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell | None | No |
 | ![alt]() | Wood Blade | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite | None | No |
+
+## STARTER DECKS
