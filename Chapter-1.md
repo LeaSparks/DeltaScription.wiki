@@ -49,3 +49,16 @@ This is a list of all the cards for the card pack: The Beginning, based off the 
 ### Equipment
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | Amber Card | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, Armored |  | No |
+| ![alt]() | Brave Ax | N/A | 3🦴 | 2 | 0 | Equipment | (ATS)Parasite, (NS)Spurred |  | No |
+| ![alt]() | Dainty Scarf | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (NS)Bandage Weaver |  | No |
+| ![alt]() | Devilsknife | N/A | 1🦴 | 5 | 0 | Equipment | (ATS)Parasite, (NS)Vampiric, (NS)Revolve |  | No |
+| ![alt]() | Dice Brace | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell |  | No |
+| ![alt]() | Iron Shackle | N/A | 2🦴 | 1 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell |  | No |
+| ![alt]() | Jevilstail | N/A | 3🦴 | 2 | 0 | Equipment | (ATS)Parasite, (NS)Bandage Weaver, (NS)Revolve, Armored |  | No |
+| ![alt]() | Mane Ax | N/A | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite |  | No |
+| ![alt]() | Ragger | N/A | 2🦴 | 2 | 0 | Equipment | (ATS)Parasite |  | No |
+| ![alt]() | Red Scarf | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (NS)Fire Resistant |  | No |
+| ![alt]() | SpookySword | N/A | 2🦴 | 2 | 0 | Equipment | (ATS)Parasite |  | No |
+| ![alt]() | White Ribbon | N/A | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell |  | No |
+| ![alt]() | Wood Blade | N/A | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite |  | No |
