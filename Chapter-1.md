@@ -1,9 +1,22 @@
-**THE BEGINNING**
+# THE BEGINNING
 This is a list of all the cards for the card pack: The Beginning, based off the first chapter of Deltarune
-### Standard Cards
+
+### Side Deck Cards
+Side Deck Cards are Cards that are only available in the Side Deck Selector.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/xq43bXNG/Rudinn.png) | Rudinn | Deck | 0 |   1   |   1    | Card Kingdom | (ATS)Cowardly, Evolve2 | Rudinn Ranger | No |
+
+### Starter Deck Exclusive Cards
+Trade Only Cards are Cards that are only available by selecting a specific Starting Deck, like the Hydra Egg.
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| | This Deck has no Starter Deck Exclusive Cards! | | | | | | | | |
+
+### Standard Cards
+Standard Cards are Cards that are available everywhere a normal card would be, including Trade Pelts, Cost Choice, Tribe Choice, Card Choice, The Prospector Event, Mule, Deck Trial and the Trader Fight.
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/hxtD1bqY/Rudinn-Ranger.png) | Rudinn Ranger | Basic | 1 |   1   |   3    | Card Kingdom | (ATS)Bond | | No |
 | ![alt](https://i.ibb.co/xSMhn6Pt/Ball.png) | Ball | Basic  | 1🩸 |   1   |   2    | Card Kingdom | (NS)Valuable |    | No |
 | ![alt](https://i.ibb.co/yF4BQwn0/Blockler-A.png) | BlocklerA | Basic  | 1🩸 1🦴 |   2   |   2    | Card Kingdom | Mighty Leap |    | No |
@@ -26,7 +39,16 @@ This is a list of all the cards for the card pack: The Beginning, based off the 
 | ![alt](https://i.ibb.co/N2CNbZ4x/Goulden-Sam.png) | Goulden Sam | Basic  | 2🩸 |   0   |   6    | Card Kingdom | (NS)Snare |    | No |
 | ![alt](https://i.ibb.co/8gJ6cN8x/Starbird.png) | Starbird | Basic  | 2🩸 |   1   |   4    | Card Kingdom, Bird | Airborne, (NS)Retreat |    | No |
 
-### Main Characters
+
+### Trade Only Cards
+Trade Only Cards are Cards that are only available at the Trade Pelts and the Trader Fight.
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| | This Deck has no Trade Only Cards! | | | | | | | | |
+
+
+### Unique Cards
+Unique Cards are Cards that are 1 of 1, and you cannot have multiple, these are often banned from Sigil Transfer.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/ynw2J1Nj/Starwalker.png) | Starwalker | Basic  | 2🩸 1🦴 |   2   |   3    | Card Kingdom | (NS)Fowl Play, Evolve4 | Final Starwalker | Yes |
@@ -36,17 +58,20 @@ This is a list of all the cards for the card pack: The Beginning, based off the 
 | ![alt](https://i.ibb.co/6c2ZqkNd/Jevil.png) | Jevil | Rare | 3🩸 5🦴 |   1   |   9    | Card Kingdom, Shadow Crystal | (NS)Marcescent, (NS)Revolve, (NS)Sharp Shot |  | Yes |
 
 ### Shop Cards
+Shop Cards are Cards that create Equipment Cards.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/yBWL7MMv/Seam.png) | Seam | Rare | 4🩸 | 1 | 6 | Card Kingdom | (NS)Mason x4, (NS)PackRatEater | DeltaSeamShop | Yes |
 | ![alt](https://i.ibb.co/zWky5TKw/Rules-Shop.png) | Rouxls Kaard's Shoppe | Rare | 4🩸 | 0 | 8 | Card Kingdom | (NS)Immaculate Form, (NS)Mason x2, Annoying | DeltaRulesShop | Yes |
 
 ### Token Cards
+Token Cards are Cards created by other Cards.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/cK12JpXd/Lancer-Bike.png) | Lancer(Bike) | Token | 1🩸 4🦴 |   3   |   5    | Card Kingdom | Bone Digger, (NS)Twister, Strafe Push | Lancer | Yes |
 
 ### Equipment
+Equipment Cards are Cards that are placed on other Cards to buff them.
 | Portrait | Name | Cost | Power | Health | Tribes | Sigils | Source | MC |
 |----------|------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt]() | Amber Card | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, Armored | DeltaRulesShop, DeltaSeamShop | No |
