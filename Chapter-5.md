@@ -37,19 +37,19 @@ Standard Cards are Cards that are available everywhere a normal card would be, i
 Trade Only Cards are Cards that are only available at the Trade Pelts and the Trader Fight.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt]() | Aqua | Trader | 1🩸 | 1 | 3 | Flower | Trifurcated Strike |  | Yes |
-| ![alt]() | Blue | Trader | 2🩸 | 2 | 5 | Flower | (ATS)Tribe Health, (ATS)Puppets gift |  | Yes |
-| ![alt]() | Green | Basic | 2🩸 | 0 | 5 | Flower | (NS)Bandage Weaver, (NS)Medicinal |  | Yes |
-| ![alt]() | Orange | Trader | 1🩸 | 0 | 3 | Flower | (NS)Sturdy, (NS)Piercing, Daus |  | No |
-| ![alt]() | Seth | Trader | 1🩸 | 1 | 3 | Flower | (ATS)Tribal Tutor, (ATS)Tribe Attack |  | Yes |
-| ![alt]() | Yellow | Trader | 2🩸 2🦴 | 3 | 3 | Flower | (ATS)Tribe Attack |  | Yes |
+| ![alt]() | Aqua | Trader | 1🩸 | 1 | 3 | Flowers | Trifurcated Strike |  | Yes |
+| ![alt]() | Blue | Trader | 2🩸 | 2 | 5 | Flowers | (ATS)Tribe Health, (ATS)Puppets gift |  | Yes |
+| ![alt]() | Green | Basic | 2🩸 | 0 | 5 | Flowers | (NS)Bandage Weaver, (NS)Medicinal |  | Yes |
+| ![alt]() | Orange | Trader | 1🩸 | 0 | 3 | Flowers | (NS)Sturdy, (NS)Piercing, Daus |  | No |
+| ![alt]() | Seth | Trader | 1🩸 | 1 | 3 | Flowers | (ATS)Tribal Tutor, (ATS)Tribe Attack |  | Yes |
+| ![alt]() | Yellow | Trader | 2🩸 2🦴 | 3 | 3 | Flowers | (ATS)Tribe Attack |  | Yes |
 
 ### Rare Cards
 Rare Cards are Cards that are often banned from Sigil Transfer and usually have the MC flag, preventing you from having more than 1.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt]() | Flowery | Rare | 5🩸 7🦴 | 2 | 5 | Flower | (NS)Kindred, Strafe |  | Yes |
-| ![alt]() | Pink | Rare | 3🩸 | 2 | 5 | Shadow Crystal, Flower | (ATS)Host, CreateBells, Sacrificial, Daus | Maddie | Yes |
+| ![alt]() | Flowery | Rare | 5🩸 7🦴 | 2 | 5 | Flowers | (NS)Kindred, Strafe |  | Yes |
+| ![alt]() | Pink | Rare | 3🩸 | 2 | 5 | Shadow Crystal, Flowers | (ATS)Host, CreateBells, Sacrificial, Daus | Maddie | Yes |
 | ![alt]() | Unoriginal Starwalker | Rare | 0 | 0 | 1 | Flower Kingdom | (ATS)Short |  | No |
 
 ### Shop Cards
