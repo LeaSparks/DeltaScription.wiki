@@ -39,7 +39,6 @@ Standard Cards are Cards that are available everywhere a normal card would be, i
 | ![alt](https://i.ibb.co/N2CNbZ4x/Goulden-Sam.png) | Goulden Sam | Basic  | 2🩸 |   0   |   6    | Card Kingdom | (NS)Snare |    | No |
 | ![alt](https://i.ibb.co/8gJ6cN8x/Starbird.png) | Starbird | Basic  | 2🩸 |   1   |   4    | Card Kingdom, Bird | Airborne, (NS)Retreat |    | No |
 
-
 ### Trade Only Cards
 Trade Only Cards are Cards that are only available at the Trade Pelts and the Trader Fight.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
@@ -47,11 +46,10 @@ Trade Only Cards are Cards that are only available at the Trade Pelts and the Tr
 | | This Deck has no Trade Only Cards! | | | | | | | | |
 
 
-### Unique Cards
-Unique Cards are Cards that are 1 of 1, and you cannot have multiple, these are often banned from Sigil Transfer.
+### Rare Cards
+Rare Cards are Cards that are often banned from Sigil Transfer and usually have the MC flag, preventing you from having more than 1.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/ynw2J1Nj/Starwalker.png) | Starwalker | Basic  | 2🩸 1🦴 |   2   |   3    | Card Kingdom | (NS)Fowl Play, Evolve4 | Final Starwalker | Yes |
 | ![alt](https://i.ibb.co/0yh2kX5g/Lancer.png) | Lancer | Rare | 1🩸 2🦴 | 2 | 5 | Card Kingdom | (NS)Twister, Bone Digger | Lancer(Bike) | Yes |
 | ![alt](https://i.ibb.co/S7R0zp8x/Rouxls-Kaard.png) | Rouxls Kaard | Rare | 3🩸 | 2 | 6 | Card Kingdom | (NS)Immaculate Form, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems, Annoying |  | Yes |
 | ![alt](https://i.ibb.co/Df8xD8Zg/King.png) | King | Rare | 2🩸 6🦴 |  | 8 | Card Kingdom | (NS)Eternal, (NS)Armortify, (NS)Coward, Bone Digger |  | Yes |
