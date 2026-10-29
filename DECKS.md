@@ -146,6 +146,6 @@
 ### BREADCRUMBS
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Rabbit Pelt | Pelt | 0 |   0   |   1    |  |  |  | No |
-| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Wolf Pelt | Pelt | 0 |   0   |   2    |  |  |  | No |
-| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Golden Pelt | Pelt | 0 |   0   |   3    |  |  |  | No |
+| ![alt]() | Rabbit Pelt | Trapper | 0 |   0   |   1    | Pelt |  | Value 1 | No |
+| ![alt]() | Wolf Pelt | Trapper | 0 |   0   |   2    | Pelt |  | Value 2 | No |
+| ![alt]() | Golden Pelt | Trapper | 0 |   0   |   3    | Pelt |  | Value 3 | No |
