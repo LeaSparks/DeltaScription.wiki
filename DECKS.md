@@ -51,6 +51,101 @@
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Plugboy | Deck | 0 |   1   |   1    | Cyber World | (NS)Venator, Null Conduit | Werewire | No |
 
-### QUEEN'S ARMY
+### KILLER QUEEN
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### TASQUE MANAGMENT
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### MALWARE
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### SWATCH'S STUDIO
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+
+## Chapter 3 decks
+
+**Side Deck**
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### ITS TV TIME
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### RETRO HEROS
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### POWER THROUPLE
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### MIKE, THE CARDS PLEASE
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+
+## Chapter 4 decks
+
+**Side Deck**
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### DARK SANCTUARY
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### A DARK ZONE
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### GERSON'S STUDY
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### THE ROARING
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+
+## Chapter 5 decks
+
+**Side Deck**
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### ALL ACCORDING TO PLANT
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### MYSTIC CLIFFS
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### CAT BITES
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### FLOWER CASTLE
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+
+## Miscellaneous decks
+
+**Side Deck**
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+
+### BREADCRUMBS
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Rabbit Pelt | Pelt | 0 |   0   |   1    |  |  |  | No |
+| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Wolf Pelt | Pelt | 0 |   0   |   2    |  |  |  | No |
+| ![alt](https://i.ibb.co/Jwbm6CMB/Plugboy.png) | Golden Pelt | Pelt | 0 |   0   |   3    |  |  |  | No |
