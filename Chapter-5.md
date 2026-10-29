@@ -49,7 +49,7 @@ Rare Cards are Cards that are often banned from Sigil Transfer and usually have 
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt]() | Flowery | Rare | 5🩸 7🦴 | 2 | 5 | Flower | (NS)Kindred, Strafe |  | Yes |
-| ![alt]() | Pink | Rare | 3🩸 | 2 | 5 | Shadow Crystal, Flower | (ATS)Host, CreateBells, Sacrificial, Daus |  | Yes |
+| ![alt]() | Pink | Rare | 3🩸 | 2 | 5 | Shadow Crystal, Flower | (ATS)Host, CreateBells, Sacrificial, Daus | Maddie | Yes |
 | ![alt]() | Unoriginal Starwalker | Rare | 0 | 0 | 1 | Flower Kingdom | (ATS)Short |  | No |
 
 ### Shop Cards
