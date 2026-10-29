@@ -56,8 +56,8 @@ Trade Only Cards are Cards that are only available at the Trade Pelts and the Tr
 | ![alt]() | Mike? | Trader | 1🩸 2🦴 | 1 | 4 | Mikes, Cat | (NS)Insectivore, (NS)Snakebite, (NS)Deerly Departed, (NS)Fowl Play, (NS)Dog Gone |  | Yes |
 
 
-### Unique Cards
-Unique Cards are Cards that are 1 of 1, and you cannot have multiple, these are often banned from Sigil Transfer.
+### Rare Cards
+Rare Cards are Cards that are often banned from Sigil Transfer and usually have the MC flag, preventing you from having more than 1.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt]() | TennaBase | Rare | 1🩸 2🔋 | 1 | 4 | TV World | (NS)Wild Shape, IceCube | COOKING, ADVENTURE BOARD, COWBOY, LIGHTNERS LIVE, SUSIEZILLA, CLEAVED, RAGE | Yes |
