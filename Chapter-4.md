@@ -14,7 +14,8 @@ Trade Only Cards are Cards that are only available by selecting a specific Start
 | | This Deck has no Starter Deck Exclusive Cards! | | | | | | | | |
 
 ### Standard Cards
-Standard Cards are Cards that are available everywhere a normal card would be, including Trade Pelts, Cost Choice, Tribe Choice, Card Choice, The Prospector Event, Mule, Deck Trial and the Trader Fight.| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+Standard Cards are Cards that are available everywhere a normal card would be, including Trade Pelts, Cost Choice, Tribe Choice, Card Choice, The Prospector Event, Mule, Deck Trial and the Trader Fight.
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt](https://i.ibb.co/SDtqn5LM/Fire-Extinguisher.png) | Fire Extinguisher | Basic | 1🦴 |   0   |   1    | Prophecy, Gem | Orange Mox, Fecundity | | No |
 | ![alt](https://i.ibb.co/SXgkTK91/Tao.png) | Tao | Basic | 1🦴 |   0   |   1    | Prophecy, Gem | Blue Mox, Fecundity | | No |
