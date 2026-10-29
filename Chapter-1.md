@@ -86,4 +86,39 @@ Equipment Cards are Cards that are placed on other Cards to buff them.
 | ![alt]() | White Ribbon | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell | None | No |
 | ![alt]() | Wood Blade | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite | None | No |
 
-## STARTER DECKS
+## Chapter 1 decks
+
+### CHESS BOARD
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/mFDSfFNp/CRound.png) | C. Round | Basic  | 1🩸 |   1   |   3    | Card Kingdom, Canine | (NS)Wavering Strike, (NS)Globetrotter, Evolve4| K. Round | No |
+| ![alt](https://i.ibb.co/vxQJX9HT/Mr-Elegance.png) | Mr. Elegance | Basic  | 4🦴 |   1   |   3    | Card Kingdom | (NS)Diagonal Strike |    | No |
+| ![alt](https://i.ibb.co/RG8NrcSK/Mr-Society.png) | Mr. Society | Basic  | 5🦴 |   1   |   4    | Card Kingdom | (NS)Home Run |    | No |
+| ![alt](https://i.ibb.co/mF55XHQY/Ponman.png) | Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | Strafe |    | No |
+| ![alt](https://i.ibb.co/dsXyG0GR/Dark-Ponman.png) | Dark Ponman | Basic  | 2🦴 |   1   |   2    | Card Kingdom | (NS)Trophy Hunter |    | No |
+
+### FOREST OF HOPES AND DREAMS
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/0y5vvQv8/Rabbick.png) | Rabbick | Basic  | 1🩸 |   1   |   3    | Card Kingdom | (NS)Downdraft |    | No |
+| ![alt](https://i.ibb.co/fVSBzYnV/Bloxer.png) | Bloxer | Basic  | 2🩸 |   2   |   3    | Card Kingdom | (NS)Landscaper, (NS)Bejeweled |    | No |
+| ![alt](https://i.ibb.co/yBWL7MMv/Seam.png) | Seam | Rare | 4🩸 | 1 | 6 | Card Kingdom | (NS)Mason x4, (NS)PackRatEater | DeltaSeamShop | Yes |
+| ![alt](https://i.ibb.co/8gJ6cN8x/Starbird.png) | Starbird | Basic  | 2🩸 |   1   |   4    | Card Kingdom, Bird | Airborne, (NS)Retreat |    | No |
+| ![alt](https://i.ibb.co/NdzXgDXY/Block-Tree.png) | Block Tree| Basic  | 1🩸 2🦴 |   0   |   6    | Card Kingdom, Terrain | (NS)Abstain, (NS)Blood From Stone, Mighty Leap |    | No |
+
+### BAKE SALE
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/LdRbgc65/Hathy.png) | Hathy | Basic  | 1🩸 |   0   |   3    | Card Kingdom | (NS)Bandage Weaver, Evolve2 | Head Hathy | No |
+| ![alt](https://i.ibb.co/hxtD1bqY/Rudinn-Ranger.png) | Rudinn Ranger | Basic | 1 |   1   |   3    | Card Kingdom | (ATS)Bond | | No |
+| ![alt](https://i.ibb.co/0yh2kX5g/Lancer.png) | Lancer | Rare | 1🩸 2🦴 | 2 | 5 | Card Kingdom | (NS)Twister, Bone Digger | Lancer(Bike) | Yes |
+| ![alt](https://i.ibb.co/ynw2J1Nj/Starwalker.png) | Starwalker | Basic  | 2🩸 1🦴 |   2   |   3    | Card Kingdom | (NS)Fowl Play, Evolve4 | Final Starwalker | Yes |
+
+### CARD CASTLE
+| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
+|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/Df8xD8Zg/King.png) | King | Rare | 2🩸 6🦴 |  | 8 | Card Kingdom | (NS)Eternal, (NS)Armortify, (NS)Coward, Bone Digger |  | Yes |
+| ![alt](https://i.ibb.co/0yh2kX5g/Lancer.png) | Lancer | Rare | 1🩸 2🦴 | 2 | 5 | Card Kingdom | (NS)Twister, Bone Digger | Lancer(Bike) | Yes |
+| ![alt](https://i.ibb.co/wFB93mhk/Head-Hathy.png) | Head Hathy | Basic  | 2🩸 2🦴 |   0   |   5    | Card Kingdom | (NS)Glitterheart, (NS)Healer |    | No |
+| ![alt](https://i.ibb.co/hxtD1bqY/Rudinn-Ranger.png) | Rudinn Ranger | Basic | 1 |   1   |   3    | Card Kingdom | (ATS)Bond | | No |
+| ![alt](https://i.ibb.co/S7R0zp8x/Rouxls-Kaard.png) | Rouxls Kaard | Rare | 3🩸 | 2 | 6 | Card Kingdom | (NS)Immaculate Form, (NS)Blue Inspiration, (NS)Bleach, (NS)Sapphire Dependant, (NS)Unstable Gems, Annoying |  | Yes |
