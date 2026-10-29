@@ -86,7 +86,7 @@ Equipment Cards are Cards that are placed on other Cards to buff them.
 | ![alt]() | White Ribbon | 1🦴 | 0 | 0 | Equipment | (ATS)Parasite, (ATS)Thick Shell | None | No |
 | ![alt]() | Wood Blade | 1🦴 | 1 | 0 | Equipment | (ATS)Parasite | None | No |
 
-## Chapter 1 decks
+## STARTER DECKS
 
 ### CHESS BOARD
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
