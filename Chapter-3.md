@@ -7,13 +7,11 @@ Side Deck Cards are Cards that are only available in the Side Deck Selector.
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt]() | Pippins | Deck | 0 |  | 1 | TV World | (NS)Pushover, (NS)Lanky x3 |  | No |
 
-
 ### Starter Deck Exclusive Cards
 Trade Only Cards are Cards that are only available by selecting a specific Starting Deck, like the Hydra Egg.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 | ![alt]() | Rouxls Kaard | N/A | 1🩸 🔵 | 0 | 5 | TV World, Card Kingdom, KillsSurvivors, Uncuttable  | (NS)Meaningless Bond, (NS)High Powered, (NS)Splash Damage When Powered, (NS)Peer Pressure, ConduitEnergy |  | Yes |
-
 
 ### Standard Cards
 Standard Cards are Cards that are available everywhere a normal card would be, including Trade Pelts, Cost Choice, Tribe Choice, Card Choice, The Prospector Event, Mule, Deck Trial and the Trader Fight.
@@ -43,7 +41,6 @@ Standard Cards are Cards that are available everywhere a normal card would be, i
 | ![alt]() | Watercooler | Basic | 1🩸 | 0 | 4 | Sanctuary, TV World, Terrain, Gem | (NS)Fire Resistant, (NS)Waterbird, Blue Mox |  | No |
 | ![alt]() | Zapper | Basic | 1🩸 | 2 | 4 | TV World | (NS)Remote Controlled, (NS)Abstain | Zapper | No |
 
-
 ### Trade Only Cards
 Trade Only Cards are Cards that are only available at the Trade Pelts and the Trader Fight.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
@@ -54,7 +51,6 @@ Trade Only Cards are Cards that are only available at the Trade Pelts and the Tr
 | ![alt]() | Mike? | Trader | 1🩸 | 0 | 2 | Mikes | (NS)Commander |  | Yes |
 | ![alt]() | Mike? | Trader | 2🩸 | 2 | 5 | Mikes | (NS)Sturdy, Sniper |  | Yes |
 | ![alt]() | Mike? | Trader | 1🩸 2🦴 | 1 | 4 | Mikes, Cat | (NS)Insectivore, (NS)Snakebite, (NS)Deerly Departed, (NS)Fowl Play, (NS)Dog Gone |  | Yes |
-
 
 ### Rare Cards
 Rare Cards are Cards that are often banned from Sigil Transfer and usually have the MC flag, preventing you from having more than 1.
@@ -67,13 +63,11 @@ Rare Cards are Cards that are often banned from Sigil Transfer and usually have 
 | ![alt]() | HERO_SWORD | Rare | 2🩸 | 1 | 5 | TV Board | (NS)Bastion, GainAttackOnKill |  | Yes |
 | ![alt]() | ERAM | Rare | 1🩸 2🔋 🔶 | 2 | 8 | TV Board | (NS)Flighty, (NS)Fire Resistant, (NS)Burning, (NS)Firebomb | Friendling | Yes |
 
-
 ### Shop Cards
 Shop Cards are Cards that create Equipment Cards.
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-
-
+| | This Deck has no Shop Cards yet! | | | | | | | | |
 
 ### Token Cards
 Token Cards are Cards created by other Cards.
@@ -92,8 +86,10 @@ Token Cards are Cards created by other Cards.
 | ![alt]() | Angry Cat | N/A | 1🩸 | 1 | 1 | TV Board | (NS)Bone Duke, (NS)Coward, (NS)Eager |  | No |
 | ![alt]() | Friendling | N/A | 0 | 2 | 1 | TV Board | (NS)Return Strike, (NS)Defiler, DrawCopyOnDeath, CorpseEater, Strafe |  | No |
 
-
-### Equipment Cards
+### Equipment
 Equipment Cards are Cards that are placed on other Cards to buff them.
-| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
-|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| Portrait | Name | Cost | Power | Health | Tribes | Sigils | Source | MC |
+|----------|------|------|-------|--------|--------|--------|----------------|-------|
+| | This Deck has no Equipment Cards yet! | | | | | | | | |
+
+## STARTER DECKS
