@@ -54,19 +54,34 @@
 ### KILLER QUEEN
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/5Wt37qP6/Queen.png) | Queen | Rare | 3🩸 5🔋 | 3 | 7 | Cyber World | (NS)Supercharge, Blue Mox, Dam Builder | Wires | Yes |
+| ![alt](https://i.ibb.co/mxpgzGN/GIGAQueen.png) | GIGA Queen | Rare | 1🩸 5🔋 🔵 | 0 | 16 | Cyber World | (NS)Clawed, (NS)Giant, (NS)Frail Latch | GIGA Arm (Left), GIGA Arm (Right)| Yes |
 
 ### TASQUE MANAGMENT
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/Y4XCgqMS/Tasque-Manager.png) | Tasque Manager | Basic | 2🦴 5🔋 | 2 | 5 | Cat | (ATS)Tribe Attack, (ATS)Tribe Health, (ATS)Tribe Tutor |  | Yes |
+| ![alt](https://i.ibb.co/9kKDw5fh/Tasque.png) | Tasque | Basic | 1🔋 | 1 | 1 | Cyber World, Cat | (NS)Spurred |  | No |
+| ![alt](https://i.ibb.co/9kKDw5fh/Tasque.png) | Tasque | Basic | 1🔋 | 1 | 1 | Cyber World, Cat | (NS)Spurred |  | No |
+| ![alt](https://i.ibb.co/9kKDw5fh/Tasque.png) | Tasque | Basic | 1🔋 | 1 | 1 | Cyber World, Cat | (NS)Spurred |  | No |
+| ![alt](https://i.ibb.co/9kKDw5fh/Tasque.png) | Tasque | Basic | 1🔋 | 1 | 1 | Cyber World, Cat | (NS)Spurred |  | No |
 
 ### MALWARE
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/Xr0tGykG/Spamton.png) | Spamton | Rare | 1🩸 2🦴 4🔋 | 3 | 7 | Cyber World, Cat | (NS)Legion, Made of Stone | Pipis | Yes |
+| ![alt](https://i.ibb.co/LzPbHDsr/Addison-Anything.png) | Addison (Anything) | Basic | 2🔋 | 1 | 1 | Cyber World | Amorphus | | No |
+| ![alt](https://i.ibb.co/3mjgC49m/Addison-Gem-Power.png) | Addison (GemPower) | Basic | 2🔋 | 0 | 2 | Cyber World | Gem Animator | | No |
+| ![alt](https://i.ibb.co/prQ9QM1r/Addison-Health.png) | Addison (Health)   | Basic | 2🔋 | 1 | 1  | Cyber World | (NS)Bandage Weaver| | No |
+| ![alt](https://i.ibb.co/V0M5LrHN/Addison-Power.png) | Addison (Power)    | Basic | 2🔋 | 0 | 2  | Cyber World | Leader | | No |
 
 ### SWATCH'S STUDIO
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-
+| ![alt](https://i.ibb.co/whw16vK6/Swatch.png) | Swatch | Rare | 2🩸 2🔋 | 1 | 5 | Equipment | (NS)Artistic License, (NS)Copier, (NS)Kin Bearer x2 | | Yes |
+| ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Red) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Orange Mox | Swatchling (Blue) | No |
+| ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Blue) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Blue Mox | Swatchling (Green) | No |
+| ![alt](https://i.ibb.co/r21Cg6J3/Swatchling.png) | Swatchling (Green) | Basic | 2🩸 2🔋 | 2 | 5 | Cyber World | Twister, Green Mox | Swatchling (Red) | No |
 
 ## Chapter 3 decks
 
