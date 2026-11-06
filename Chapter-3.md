@@ -48,9 +48,9 @@ Trade Only Cards are Cards that are only available at the Trade Pelts and the Tr
 | ![alt]() | Lanino | Trader | 1🩸 2🦴 | 1 | 5 | TV World | (NS)Tender Bond, (NS)Hot Conduit, (NS)Ignition |  | Yes |
 | ![alt]() | Elnina | Trader | 1🩸 2🔋 | 2 | 4 | TV World | (NS)Tender Bond, (NS)Cute, (NS)Sapphire Conduit, (ATS)Electric |  | Yes |
 | ![alt]() | Gatcha Ball | Trader | 1🔋 |  | 5 | TV World, Terrain | (NS)Snare, (NS)Mystery Mox |  | No |
-| ![alt]() | Mike? | Trader | 1🩸 | 0 | 2 | Mikes | (NS)Commander |  | Yes |
-| ![alt]() | Mike? | Trader | 2🩸 | 2 | 5 | Mikes | (NS)Sturdy, Sniper |  | Yes |
-| ![alt]() | Mike? | Trader | 1🩸 2🦴 | 1 | 4 | Mikes, Cat | (NS)Insectivore, (NS)Snakebite, (NS)Deerly Departed, (NS)Fowl Play, (NS)Dog Gone |  | Yes |
+| ![alt]() | Battat | Trader | 1🩸 | 0 | 2 | Mikes | (NS)Commander |  | Yes |
+| ![alt]() | Jongler | Trader | 2🩸 | 2 | 5 | Mikes | (NS)Sturdy, Sniper |  | Yes |
+| ![alt]() | Pluey | Trader | 1🩸 2🦴 | 1 | 4 | Mikes, Cat | (NS)Insectivore, (NS)Snakebite, (NS)Deerly Departed, (NS)Fowl Play, (NS)Dog Gone |  | Yes |
 
 ### Rare Cards
 Rare Cards are Cards that are often banned from Sigil Transfer and usually have the MC flag, preventing you from having more than 1.
