@@ -88,45 +88,74 @@
 **Side Deck**
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | Pippins | Deck | 0 |  | 1 | TV World | (NS)Pushover, (NS)Lanky x3 |  | No |
 
 ### ITS TV TIME
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | TennaBase | Rare | 1🩸 2🔋 | 1 | 4 | TV World | (NS)Wild Shape, IceCube | COOKING, ADVENTURE BOARD, COWBOY, LIGHTNERS LIVE, SUSIEZILLA, CLEAVED, RAGE | Yes |
+| ![alt]() | Gatcha Ball | Trader | 1🔋 |  | 5 | TV World, Terrain | (NS)Snare, (NS)Mystery Mox |  | No |
+| ![alt]() | Gatcha Ball | Trader | 1🔋 |  | 5 | TV World, Terrain | (NS)Snare, (NS)Mystery Mox |  | No |
 
 ### RETRO HEROS
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | HERO_AXE | Rare | 2🩸 | 1 | 6 | TV Board | (NS)Cleaving, (NS)Spurred |  | Yes |
+| ![alt]() | HERO_SCARF | Rare | 1🩸 | 1 | 4 | TV Board, Goat | (NS)Prophecy, (NS)Burning Latch, GainGemTriple |  | Yes |
+| ![alt]() | HERO_SWORD | Rare | 2🩸 | 1 | 5 | TV Board | (NS)Bastion, GainAttackOnKill |  | Yes |
 
 ### POWER THROUPLE
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | Lanino | Trader | 1🩸 2🦴 | 1 | 5 | TV World | (NS)Tender Bond, (NS)Hot Conduit, (NS)Ignition |  | Yes |
+| ![alt]() | Rouxls Kaard | N/A | 1🩸 🔵 | 0 | 5 | TV World, Card Kingdom, KillsSurvivors, Uncuttable  | (NS)Meaningless Bond, (NS)High Powered, (NS)Splash Damage When Powered, (NS)Peer Pressure, ConduitEnergy |  | Yes |
+| ![alt]() | Elnina | Trader | 1🩸 2🔋 | 2 | 4 | TV World | (NS)Tender Bond, (NS)Cute, (NS)Sapphire Conduit, (ATS)Electric |  | Yes |
 
 ### MIKE, THE CARDS PLEASE
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-
+| ![alt]() | Battat | Trader | 1🩸 | 0 | 2 | Mikes | (NS)Commander |  | Yes |
+| ![alt]() | Jongler | Trader | 2🩸 | 2 | 5 | Mikes | (NS)Sturdy, Sniper |  | Yes |
+| ![alt]() | Pluey | Trader | 1🩸 2🦴 | 1 | 4 | Mikes, Cat | (NS)Insectivore, (NS)Snakebite, (NS)Deerly Departed, (NS)Fowl Play, (NS)Dog Gone |  | Yes |
 
 ## Chapter 4 decks
 
 **Side Deck**
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/C3tKtF9S/Cuptain.png) | Cuptain | Deck | 0 | (NS)⏫ |   1    | Prophecy |  |  | No |
 
 ### DARK SANCTUARY
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/rGqbkwSt/Guei.png) | Guei | Basic | 1🩸 3🦴 |   2   |   4    | Prophecy, Gem | (NS)Fire Resistant, (NS)Burning | | No |
+| ![alt](https://i.ibb.co/Sw3vVmjC/Mizzle.png) | Mizzle | Basic | 2🦴 |   1   |   3    | Prophecy | (NS)Fire Resistant, (ATS)Asleep, Airborne, Waterborne | | No |
+| ![alt](https://i.ibb.co/Sw3vVmjC/Mizzle.png) | Mizzle | Basic | 2🦴 |   1   |   3    | Prophecy | (NS)Fire Resistant, (ATS)Asleep, Airborne, Waterborne | | No |
+| ![alt](https://i.ibb.co/WWZxWZTM/Organikk-A.png) | Organikk | Basic | 1🩸 1🦴 |   1   |   2    | Prophecy | Evolve1 | Organikk Duet | No |
 
 ### A DARK ZONE
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/rGqbkwSt/Guei.png) | Guei | Basic | 1🩸 3🦴 |   2   |   4    | Prophecy, Gem | (NS)Fire Resistant, (NS)Burning | | No |
+| ![alt](https://i.ibb.co/SDtqn5LM/Fire-Extinguisher.png) | Fire Extinguisher | Basic | 1🦴 |   0   |   1    | Prophecy, Gem | Orange Mox, Fecundity | | No |
+| ![alt](https://i.ibb.co/F4F1tYs3/YOURTAKINGTOOLONG.png) | YOUR TAKING TOO LONG | Trader | 🔶 | 10 | 10 | Prophecy | Omni Strike, (NS)Doomed1, Overclocked |  | No |
+| ![alt](https://i.ibb.co/x8sWJjQh/Jackenstein.png) | Jackenstein | Rare | 3🩸 🔶 | 3 | 8 | Prophecy | (NS)Transformer | Jackenstein (Darkness) | Yes |
 
 ### GERSON'S STUDY
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/rGqbkwSt/Guei.png) | Guei | Basic | 1🩸 3🦴 |   2   |   4    | Prophecy, Gem | (NS)Fire Resistant, (NS)Burning | | No |
+| ![alt](https://i.ibb.co/rGqbkwSt/Guei.png) | Guei | Basic | 1🩸 3🦴 |   2   |   4    | Prophecy, Gem | (NS)Fire Resistant, (NS)Burning | | No |
+| ![alt](https://i.ibb.co/kspbDVyX/Old-Man.png) | Old Man | Rare | 2🩸 ![](https://i.ibb.co/VWVDRqCM/Mox-Green.png) | 1 | 6 | Prophecy | Great Mox, (NS)Call To Arms, (NS)Unhammerable |  | Yes |
 
 ### THE ROARING
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt](https://i.ibb.co/Txh1TM4c/Titan.png) | Titan | Rare | 6🩸 6🦴 🔵 ![](https://i.ibb.co/VWVDRqCM/Mox-Green.png) 🔶 | 1 | 22 | Titanspawn, Uncuttable, Terrain | (NS)Annihilation, (NS)Docile, (NS)Enraged, (NS)Giant, (NS)Rupture, (NS)Kindred, (NS)Gooey, Mighty Leap |  | Yes |
+| ![alt](https://i.ibb.co/vxdTJKrq/Titan-Spawn-A.png) | Titanspawn (Common) | N/A | 0 |   1   | 2 | Titanspawn | (NS)Docile |  | No |
+| ![alt](https://i.ibb.co/hFnRXXTp/Titan-Spawn-B.png) | Titanspawn (Rare) | N/A | 0 |   2   | 4 | Titanspawn | (NS)Docile, (NS)Blood Guzzler |  | No |
+| ![alt](https://i.ibb.co/gL45kvTj/Unknown.png) | Unknown | Basic | 3🩸 ![](https://i.ibb.co/VWVDRqCM/Mox-Green.png) |   0   |   1    | Titanspawn | Touch of Death, Repulsive, (NS)Doomed3 |  | No |
+| ![alt]() | The Roaring Knight | Rare | 2🩸 12🦴 | 1 | 25 | Hooved, Shadow Crystal | (NS)Sharper Quills, DoubleStrike |  | Yes |
 
 
 ## Chapter 5 decks
@@ -134,29 +163,42 @@
 **Side Deck**
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | Floradinn | Deck | 0 | 0 | 1 | Flower Kingdom | (NS)Entangle |  | No |
 
 ### ALL ACCORDING TO PLANT
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | Aqua | Trader | 1🩸 | 1 | 3 | Flowers | Trifurcated Strike |  | Yes |
+| ![alt]() | Blue | Trader | 2🩸 | 2 | 5 | Flowers | (ATS)Tribe Health, (ATS)Puppets gift |  | Yes |
+| ![alt]() | Green | Basic | 2🩸 | 0 | 5 | Flowers | (NS)Bandage Weaver, (NS)Medicinal |  | Yes |
+| ![alt]() | Orange | Trader | 1🩸 | 0 | 3 | Flowers | (NS)Sturdy, (NS)Piercing, Daus |  | No |
+| ![alt]() | Seth | Trader | 1🩸 | 1 | 3 | Flowers | (ATS)Tribal Tutor, (ATS)Tribe Attack |  | Yes |
+| ![alt]() | Yellow | Trader | 2🩸 2🦴 | 3 | 3 | Flowers | (ATS)Tribe Attack |  | Yes |
 
 ### MYSTIC CLIFFS
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | Sheary | Basic | 2🩸 |  | 2 | Card Kingdom, Flower Kingdom | (NS)Snip |  | No |
+| ![alt]() | Netskie | Basic | 2🩸 1🦴 | 2 | 3 | Flower Kingdom | (NS)Sigil Mimic |  | No |
+| ![alt]() | Shi | Basic | 1🩸 | 2 | 4 | Flower Kingdom | (NS)Wimpy, (NS)Diagonal Strike, Mighty Leap |  | No |
+| ![alt]() | Shi | Basic | 1🩸 | 2 | 4 | Flower Kingdom | (NS)Wimpy, (NS)Diagonal Strike, Mighty Leap |  | No |
 
 ### CAT BITES
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
+| ![alt]() | Pink | Rare | 3🩸 | 2 | 5 | Shadow Crystal, Flowers | (ATS)Host, CreateBells, Sacrificial, Daus | Maddie | Yes |
+| ![alt]() | Maddie | N/A | 1🩸 3🦴 | 2 | 3 | Shadow Crystal, Lightner | (NS)Immaterial, Sacrificial, Daus |  | Yes |
+| ![alt]() | Zenlooker | Basic | 2🦴 | 1 | 1 | Flower Kingdom, Cat |  |  | No |
+| ![alt]() | IMG_FRIEND | Rare | 3🩸 6🦴 | 6 | 6 | Cat, KillsSurvivors, Uncuttable  | SteelTrap, Loose Tail | Tail of Hell | No |
 
 ### FLOWER CASTLE
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
 |----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
-
+| ![alt]() | Shinobeetle | Basic | 1🩸 | 2 | 3 | Flower Kingdom, Insect | (ATS)Inaccurate, (ATS)Picky |  | No |
+| ![alt]() | Terakota | Basic | 2🩸 2🦴 | 1 | 5 | Flower Kingdom | (NS)Soak |  | No |
+| ![alt]() | Pot Archer | Basic | 1🩸 2🦴 | 1 | 3 | Flower Kingdom | Sniper |  | No |
 
 ## Miscellaneous decks
-
-**Side Deck**
-| Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
-|----------|------|--------|------|-------|--------|--------|--------|----------------|-------|
 
 ### BREADCRUMBS
 | Portrait | Name | Rarity | Cost | Power | Health | Tribes | Sigils | Evolve/Other | MC |
